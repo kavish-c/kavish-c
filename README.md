@@ -12,9 +12,9 @@ FPGA & Digital Design — Verilog, VHDL, Xilinx Vivado
 
 Embedded Systems — ESP32, Raspberry Pi, Arduino
 
-Programming — C, C++, Python, MATLAB
+Programming — C, Python, MATLAB
 
-Hardware Interfacing — I2C, UART, SPI, GPIO
+Hardware Interfacing — I2C, UART, SPI
 
 Signal Processing & Computer Vision
 
@@ -28,7 +28,7 @@ Tech: Spartan-7 FPGA, Verilog, MATLAB, Vivado
 
 ### Smart ToF Imaging System
 
-Interfacing the VL53L5CX 8×8 Time-of-Flight sensor with ESP32 and FPGA hardware for spatial data acquisition and processing.
+Interfacing the VL53L5CX 4×4 Time-of-Flight sensor with ESP32 and FPGA hardware for spatial data acquisition and processing.
 
 Tech: ESP32, Spartan-7, I2C, Verilog
 
@@ -42,7 +42,7 @@ Tech: ESP8266, Embedded C, Sensors
 
 ### Maneuver-First Active Protection for Unmanned Ground Vehicles: Real-Time Threat Assessment and Response Arbitration
 
-Accepted at ISED 2026, NIT Warangal.
+Accepted at ISED 2026, NIT Warangal. An IEEE conference.
 
 ## 📫 Connect
 
